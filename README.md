@@ -1,0 +1,2 @@
+# mobotrixappstudio
+privacypolicy
